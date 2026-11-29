@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../user-admin"
+		},
+		{
+			"path": "../../user-frontend"
+		}
+	]
+}
